@@ -1,8 +1,4 @@
-_build/
-_opam/
-inputs/
-.sl/
-.git/
-.DS_Store
-.envrc
+.bsp
 .direnv
+.metals
+.scala-build
